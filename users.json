@@ -1,6 +1,2 @@
-{
-  "users": [
-    {"name": "abdullah", "pass": "1234"},
-    {"name": "fahd", "pass": "abcd"}
-  ]
-}
+abdullah:1234
+fahd:abcd
